@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      :root {
+        --text: white;
+        --Navbg: black;
+      }
+      * {
+        padding: 0;
+        margin: 0;
+      }
+      nav {
+        box-sizing: border-box;
+        display: inline-block;
+        width: 100vw;
+        height: 45px;
+        background-color: var(--Navbg);
+        color: var(--text);
+      }
+      nav > h1 {
+        display: inline-block;
+        padding-left: 15px;
+        margin-top: 5px;
+      }
+      nav > ul {
+        display: inline-block;
+        position: absolute;
+        right: 20px;
+      }
+      nav > ul li {
+        display: inline-block;
+        padding: 5px 10px;
+        margin: 10px 4px;
+      }
+      nav ul li:hover {
+        outline: 2px solid var(--text);
+        border-radius: 5px;
+      }
+
+      @media screen and (max-width: 555px) {
+        nav > ul {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <h1>NavBar</h1>
+
+      <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>skills</li>
+        <li>project</li>
+        <li>contact</li>
+      </ul>
+    </nav>
+  </body>
+</html>
